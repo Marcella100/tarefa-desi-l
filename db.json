@@ -1,0 +1,31 @@
+{
+  "autores": [
+    {
+      "id": 1,
+      "nome": "Machado de Assis",
+      "foto": "/img/img-machado-de-assis.jpg",
+      "descricao": "Escritor brasileiro, considerado um dos maiores nomes da literatura nacional.",
+      "biografia": "Machado de Assis foi romancista, cronista, dramaturgo e poeta...",
+      "especialidade": "Literatura Brasileira",
+      "cidade": "Rio de Janeiro"
+    },
+    {
+      "id": 2,
+      "nome": "Clarice Lispector",
+      "foto": "/img/img-clarice-lispector.jpg",
+      "descricao": "Romancista e contista brasileira, famosa por sua escrita introspectiva.",
+      "biografia": "Clarice Lispector nasceu na Ucrânia e se mudou para o Brasil ainda bebê...",
+      "especialidade": "Literatura Brasileira",
+      "cidade": "Recife"
+    },
+    {
+      "id": 3,
+      "nome": "Jorge Amado",
+      "foto": "/img/img-jorge-amado.jpg",
+      "descricao": "Romancista brasileiro famoso por retratar a cultura baiana.",
+      "biografia": "Jorge Amado nasceu em Itabuna, Bahia, e escreveu obras que destacam a vida do povo baiano...",
+      "especialidade": "Literatura Brasileira",
+      "cidade": "Salvador"
+    }
+  ]
+}
